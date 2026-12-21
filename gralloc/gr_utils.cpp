@@ -32,6 +32,9 @@
 #endif
 
 #include <drm/drm_fourcc.h>
+#ifndef DRM_FORMAT_MOD_QCOM_DX
+#include <display/drm/sde_drm.h>
+#endif
 
 #include <cutils/properties.h>
 #include <algorithm>
